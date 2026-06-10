@@ -121,16 +121,18 @@ Create a `.env` file in the root directory:
 ```env
 PORT=3000
 
-MONGODB_URI=your_mongodb_connection_string
+db_url=your_mongodb_connection_string
 
-JWT_SECRET=your_super_secure_jwt_secret
+jwt_secret=your_jwt_secret
+
+CLIENT_ID=your_google_client_id
+
+CLIENT_SECRET=your_google_client_secret
+
+REFRESH_TOKEN=your_google_refresh_token
 
 EMAIL_USER=your_email@gmail.com
-
-EMAIL_PASS=your_app_password
 ```
-
-> ⚠️ If using Gmail, use an App Password instead of your actual account password.
 
 ## 4️⃣ Start the Server
 
